@@ -1,0 +1,5 @@
+Adafruit CircuitPython 10.2.0-alpha.1-30-g039ebae466 on 2026-03-20; Pimoroni Pico Plus 2 W with rp2350b
+Board ID:pimoroni_pico_plus2w
+UID:308BE4C1A9A3B9D3
+MAC:28:CD:C1:FF:C2:12
+boot.py output:

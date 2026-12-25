@@ -1,0 +1,34 @@
+Wozmon and Microsoft BASIC
+=========================
+
+wozmon_basic.bin starts Wozmon at $FF00 and places BASIC at $8000.
+At the Wozmon prompt, enter 8000R. At BASIC's MEMORY SIZE and TERMINAL
+WIDTH prompts, press Enter to use the defaults. Reset the emulator to
+return to Wozmon. Programs are held in volatile RAM.
+
+The BASIC source is based on Michael Steil and contributors' msbasic:
+https://github.com/mist64/msbasic
+Revision: 2a0bc2fe0db13f8cf1b5c40b1d5617263cdb9cb4
+The upstream README identifies its license as 2-clause BSD and credits
+the contributors. The adapted source and upstream README are preserved
+in msbasic-source.zip.
+
+The w65c816sxb target was adapted for this emulator: BASIC runs at $8000,
+RAM starts at $0300, and character I/O uses the ACIA at $5000-$5001.
+The ROM retains the Wozmon code and vectors from wozmon.bin.
+
+To rebuild, extract msbasic-source.zip, install cc65, and in the extracted
+directory run:
+
+  ca65 -D w65c816sxb msbasic.s -o basic.o
+  ld65 -C w65c816sxb.cfg basic.o -o basic.bin
+
+Combine basic.bin with the existing wozmon.bin by copying BASIC to the
+start of a 32768-byte copy of Wozmon. Do not overwrite Wozmon at $FF00
+or the interrupt vectors. Example PowerShell, from the ROM directory:
+
+  $rom = [IO.File]::ReadAllBytes("wozmon.bin")
+  $basic = [IO.File]::ReadAllBytes("basic.bin")
+  if ($basic.Length -gt 0x7F00) { throw "BASIC overlaps Wozmon" }
+  [Array]::Copy($basic, $rom, $basic.Length)
+  [IO.File]::WriteAllBytes("wozmon_basic.bin", $rom)

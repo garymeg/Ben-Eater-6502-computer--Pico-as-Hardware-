@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"python.languageServer": "Pylance",
+		"circuitpython.board.version": "10.2.0-alpha.1-30-g039ebae466",
+		"circuitpython.board.vid": "0x2E8A",
+		"circuitpython.board.pid": "0x10BD",
+		"python.analysis.diagnosticSeverityOverrides": {
+			"reportMissingModuleSource": "none",
+			"reportShadowedImports": "none"
+		},
+		"python.analysis.extraPaths": [
+			"c:\\Users\\gmeth\\.vscode\\extensions\\wmerkens.vscode-circuitpython-v2-cursor-ai-0.3.3\\boards\\0x2E8A\\0x10BD",
+			"c:\\Users\\gmeth\\.vscode\\extensions\\wmerkens.vscode-circuitpython-v2-cursor-ai-0.3.3\\stubs",
+			"c:\\Users\\gmeth\\AppData\\Roaming\\Code\\User\\globalStorage\\wmerkens.vscode-circuitpython-v2-cursor-ai\\bundle\\20251004\\adafruit-circuitpython-bundle-py-20251004\\lib",
+			"H:\\lib"
+		]
+	}
+}

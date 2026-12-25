@@ -1,0 +1,44 @@
+{
+    "timezone": 3600, 
+    "sys": {
+        "type": 2, 
+        "sunrise": 1778386093, 
+        "country": "GB", 
+        "id": 20750, 
+        "sunset": 1778442086
+        }, 
+    "base": "stations", 
+    "main": {
+        "pressure": 1019, 
+        "feels_like": 10, 
+        "temp_max": 11.16, 
+        "temp": 11.16, 
+        "temp_min": 10, 
+        "humidity": 64, 
+        "sea_level": 1019, 
+        "grnd_level": 1019
+        }, 
+    "visibility": 10000, 
+    "id": 2637762, 
+    "clouds": {
+        "all": 5
+        }, 
+    "coord": {
+        "lon": 0.4037, 
+        "lat": 53.1438
+        }, 
+    "name": "Skegness", 
+    "cod": 200, 
+    "weather": [{
+        "id": 800, 
+        "icon": "01d", 
+        "main": "Clear", 
+        "description": "clear sky"
+        }], 
+    "dt": 1778422000, 
+    "wind": {
+        "gust": 7.96, 
+        "speed": 7.61, 
+        "deg": 34
+        }
+}
